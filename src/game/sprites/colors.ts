@@ -1,0 +1,15 @@
+export const COLORS = {
+  player: "#00FF00",
+  playerBullet: "#FFFFFF",
+  squid: "#FFFFFF",
+  crab: "#FFFFFF",
+  octopus: "#FFFFFF",
+  ufo: "#FF0000",
+  shield: "#00FF00",
+  enemyShotRolling: "#FFFFFF",
+  enemyShotPlunger: "#FFFFFF",
+  enemyShotSquiggly: "#FFFFFF",
+  explosion: "#FFFFFF",
+  text: "#FFFFFF",
+  ground: "#00FF00",
+} as const;
