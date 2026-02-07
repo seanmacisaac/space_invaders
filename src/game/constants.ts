@@ -27,7 +27,7 @@ export const INVADER_TOTAL = INVADER_ROWS * INVADER_COLS;
 export const INVADER_SPACING_X = 16;
 export const INVADER_SPACING_Y = 16;
 export const INVADER_START_X = 26;
-export const INVADER_START_Y = 64;
+export const INVADER_START_Y = 48;
 export const INVADER_DROP = 8;
 export const INVADER_STEP_X = 2; // pixels per step
 

@@ -55,13 +55,13 @@ export class InvaderFormation {
   /** Ticks between formation moves - fewer invaders = faster */
   get moveInterval(): number {
     const alive = this.aliveCount;
-    if (alive <= 1) return 1;
-    if (alive <= 5) return 2;
-    if (alive <= 10) return 3;
-    if (alive <= 20) return 6;
-    if (alive <= 30) return 8;
-    if (alive <= 40) return 10;
-    return 12;
+    if (alive <= 1) return 2;
+    if (alive <= 5) return 4;
+    if (alive <= 10) return 6;
+    if (alive <= 20) return 10;
+    if (alive <= 30) return 14;
+    if (alive <= 40) return 16;
+    return 18;
   }
 
   update(): void {
