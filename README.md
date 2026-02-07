@@ -2,7 +2,10 @@
 
 A web-based clone of the 1978 Taito Space Invaders arcade game, built with React, TypeScript, and HTML5 Canvas.
 
-![Controls: Arrow keys to move, Space to fire, P to pause](https://img.shields.io/badge/controls-arrows%20%2B%20space-green)
+<p align="center">
+  <img src="screenshots/menu.jpg" alt="Main menu" width="360" />
+  <img src="screenshots/gameplay.jpg" alt="Gameplay" width="360" />
+</p>
 
 ## Running Locally
 
